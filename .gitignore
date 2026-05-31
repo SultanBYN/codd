@@ -1,5 +1,4 @@
 target
-.env
 .flatpak-builder
 _build
 _build-flatpak-check
@@ -8,3 +7,5 @@ build-dir
 scripts/flatpak-cargo-generator.py
 .direnv/
 install/
+config.bat
+node_modules
